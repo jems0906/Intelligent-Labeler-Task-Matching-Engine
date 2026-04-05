@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+sample_records.csv
+data/app_state.json
+tests/
